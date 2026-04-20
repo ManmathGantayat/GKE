@@ -65,11 +65,10 @@ kubectl version
 ```
 📌 2. Authenticate gcloud (if needed)  (optional)
 
-If you didn't use a service account or need user login:
+- hit the below comnd and copy the login url and paste it on broswer give the access and copy the verification code and paste it on server:
 ```
 gcloud auth login		
 
-####If you're using the VM with a default service account, you likely already have access. You can check active account:
 
 gcloud config list account
 ```
